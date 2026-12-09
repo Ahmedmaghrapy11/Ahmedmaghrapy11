@@ -25,10 +25,10 @@ I'm a software engineer with **3+ years** of experience building production back
 | Project | What I built | Stack |
 |---|---|---|
 | **BasketPort**: blockchain B2B trade platform | Led the 3-week turnaround, fixed 104 bugs, integrated Rox blockchain wallets, built 12 trade-term variations for checkout and RFQ | Laravel, MySQL, AWS S3 |
-| **Kassarah**: construction materials trading (KSA) | Driver delivery API, wallet and commission logic using value objects, JWT session invalidation, Odoo ERP sync | Laravel, MySQL, Odoo |
-| **Souq Alattarh**: multi-vendor marketplace | Damen and HyperPay payment gateways, Masoul and RoadLink shipping APIs | Laravel, MySQL |
-| **TPA**: team and project allocation platform | Service-layer refactor, real-time chat with WebSockets, secured Agora video calls | Laravel, WebSockets, Agora, Docker |
-| **PersonaRise**: AI personal branding tool | Full-stack app integrating LLM APIs | ChatGPT & Gemini APIs |
+| **Kassarah**: construction materials trading (KSA) | Driver delivery API, wallet and commission logic using value objects, JWT session invalidation, Odoo ERP sync | PHP/Laravel, MySQL, Odoo API |
+| **Souq Alattarh**: multi-vendor marketplace | Damen and HyperPay payment gateways, Masoul and RoadLink shipping APIs | PHP?Laravel, MySQL |
+| **TPA**: team and project allocation platform | Service-layer refactor, real-time chat with WebSockets, secured Agora video calls | PHP/Laravel, WebSockets, Agora, Docker |
+| **PersonaRise**: AI personal branding tool | Full-stack app integrating LLM APIs | PHP/Laravel, MySQL, ReactJS, ChatGPT & Gemini APIs |
 
 ➡️ More details on my [portfolio](https://ahmad-maghrapy.vercel.app/).
 
